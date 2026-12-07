@@ -167,6 +167,13 @@ Commit messages are in German, short subject line, with the Claude co-author tra
   advertiser verification is still missing, so business name and logo cannot be attached yet; image assets were
   rejected (account not yet eligible). Retry both later with the files in `assets/img/ads/`. In 4–6 weeks, once
   "Spende abgeschlossen" has data, consider making "Bezahlvorgang starten" a secondary conversion.
+  Status 2026-12-04: only 6 impressions in 18 days. Fixed 2026-12-07: account goal "Seitenaufrufe" (PAGE_VIEW) is no
+  longer biddable (it had no primary action, which throttled delivery), both campaigns switched from "Conversions
+  maximieren" to "Klicks maximieren" (max CPC $2, Ad Grants limit), 28 broader keywords added, plus Christmas ad groups
+  "Weihnachtsspende" (DE) and "Christmas Giving" (EN). **Pause both Christmas ad groups in early January.** Switch back
+  to "Conversions maximieren" once the account has 15–30 conversions. Ad Grants needs ≥ 5 % account CTR per month;
+  November 2026 ended at 0 % (6 impressions), so December must reach 5 %. The saved Ads script
+  "Kampagnen prüfen (nur lesen)" only reads data (run it with "Vorschau").
 - Optional Formspree endpoint for the contact form (then extend the privacy policy).
 - Native review of the Kiswahili texts.
 - Yearly: update the Transparenz page (annual report, funds), check external links.
